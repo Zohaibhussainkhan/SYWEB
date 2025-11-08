@@ -1,0 +1,160 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#container1{
+background-color: #eeeeee;
+padding: 20px;
+
+}
+
+#flag{
+    height: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    justify-content: left;
+    }
+
+#lang-btn{
+ 
+    background-color: #FFF;
+    border: 1px solid #d9d9d9;
+    padding: 4px 15px;
+    height: 32px;
+    width: 80px;
+    margin-left: 600px;
+
+}
+
+#container-2{
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+    height: 60px;
+    border-bottom: 2px solid #d9d9d9;
+    position: sticky;
+    top: 0;
+
+}
+#container-3{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+   
+
+}
+a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-right: 30px;
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    text-decoration: underline;
+    background-color: #54df4f;
+}
+.btn-2{
+    width: 100px;
+    height: 35px;
+    margin-right: 15px;
+    background-color: #3b82f6;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+    color: #FFF
+}
+
+#slide1{
+   display: flex;
+   
+}
+
+#matter{
+    font-size: 20px;
+    margin: 200px auto;
+    margin-left: 20px;
+}
+#slide2{
+   display: flex;
+
+   
+}
+#explore-more{
+    margin-top: 30px;
+    height: 50px;
+    width: 200px;
+    background-color: white;
+    font-size: large;
+
+}
+#explore-more:hover{
+    background-color: #54df4f;
+
+}
+
+#gazadiv{
+    height: 100px;
+    margin: 50px auto;
+    background-color: #71a70e33;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+}
+.gen{
+    background-color: black;
+    color: white;
+    border: 10px solid black;
+    
+
+}
+#amt{
+    height: 36px;
+   border: 1px solid black;
+    
+}
+.gazabuttons{
+    padding: 100px;
+    height: 53px;
+    border: 10px;
+    border-style: none;
+    border-radius: 10px;
+    padding: 5px 10px;
+    background-color: #FFF;
+    font-weight:700;
+    margin: 10px;
+
+}
+.gazabuttons:hover{
+    background-color: #6d6e6d;
+ cursor: pointer;
+}
+#quick{
+   
+    padding: 100px;
+    height: 53px;
+    border: 10px;
+    border-style: none;
+    border-radius: 10px;
+    padding: 5px 10px;
+    background-color: #FFF;
+    font-weight:700;
+}
+#quick:hover{
+ background-color: #54df4f;
+ cursor: pointer;
+}
+
+#supportgz{
+    padding: 80px;
+}
+
+#footer{
+    height: 200px;
+    background-image: url(https://t3.ftcdn.net/jpg/05/08/74/68/360_F_508746888_tl2EUHrIm1NpPBcwLufaAzbMqNO2kqwR.jpg);
+}
